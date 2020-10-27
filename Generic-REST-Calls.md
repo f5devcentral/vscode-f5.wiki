@@ -1,0 +1,1 @@
+information about how to generate generic HTTP REST calls
