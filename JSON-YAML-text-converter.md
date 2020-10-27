@@ -1,0 +1,1 @@
+Information about how to use the json <-> yaml converter right-click
