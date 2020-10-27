@@ -1,0 +1,1 @@
+Information about how the extension does schema validation
