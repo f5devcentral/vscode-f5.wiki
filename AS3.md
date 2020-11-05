@@ -1,1 +1,0 @@
-Information about working with as3 in the extension
